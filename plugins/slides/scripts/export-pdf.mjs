@@ -98,6 +98,10 @@ for (let i = 0; i < slideCount; i++) {
     slides.forEach((s, j) => {
       if (j === idx) {
         s.style.display = '';
+        s.style.visibility = 'visible';
+        s.style.opacity = '1';
+        s.style.pointerEvents = 'auto';
+        s.style.transform = 'none';
         s.style.position = 'fixed';
         s.style.top = '0';
         s.style.left = '0';
@@ -106,6 +110,7 @@ for (let i = 0; i < slideCount; i++) {
         s.style.zIndex = '9999';
       } else {
         s.style.display = 'none';
+        s.style.visibility = 'hidden';
       }
     });
   }, i, SELECTOR);
